@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "637158805297",
+    "project_id": "tugas-firebase-apb",
+    "storage_bucket": "tugas-firebase-apb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:637158805297:android:97d8322ddd05ed82c32a10",
+        "android_client_info": {
+          "package_name": "com.example.dopaquest_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "637158805297-vh1q73hq8vnilhv3nakpbfhtn686apcm.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAF64P0jBMfsuY07jZok4svnzVf8hpbOmM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "637158805297-vh1q73hq8vnilhv3nakpbfhtn686apcm.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
